@@ -53,7 +53,7 @@ Follow these steps to interact with the contract using Foundry:
  **Clone the repository**
 ```sh
 
-https://github.com/moeenali01/CSAMM-Constant-Sum-Automated-Market-Maker-Contract.git
+https://github.com/maleeha045/Constant-Sum-Automated-Market-Maker-.git
 cd CSAMM-Constant-Sum-Automated-Market-Maker-Contract.git
 ```
  **Install dependencies**
